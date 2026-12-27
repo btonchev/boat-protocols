@@ -4,8 +4,7 @@
 
 1. Secure hitch in place
 1. Mount plugs
-1. Remove the side windshields 
-1. Open gasoline breather 
+1. Remove the side windshields
 1. Load all equipment on the boat
 1. ⁠Check we have water, sunscreen, etc.
 1. Disconnect photovoltaic land panel
@@ -25,7 +24,6 @@
 1. Wash the motor with the motor flusher
 1. Mount plugs
 1. Trim up the m⁠otor
-1. Close gasoline breather
 1. Disconnect photovoltaic boat panel
 1. Connect photovoltaic land panel
 1. Sync chart ploter with Active Captain waypoints
